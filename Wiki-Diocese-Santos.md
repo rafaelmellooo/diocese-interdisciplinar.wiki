@@ -28,3 +28,16 @@ Ambiente de desenvolvimento integrado (IDE) para criar apps Android. Foi utiliza
 
 ### Insomnia
 Aplicativo para testar e depurar APIs REST. Ele permite enviar requisições HTTP e ver as respostas em uma interface intuitiva e fácil de usar.
+
+***
+## Funcionalidades
+
+**Versículo Diário:** Ao abrir o aplicativo, o usuário será recebido com um versículo bíblico selecionado aleatoriamente, proporcionando um momento de inspiração diária.
+
+**Localizar Missas:** A funcionalidade central do aplicativo permite visualizar no mapa as capelas da Baixada Santista. Além de mostrar a distância do usuário até a capela desejada, é possível filtrar por cidade e horários de missas preferidos, proporcionando uma experiência personalizada.
+
+**Agendar Missa:** Ao selecionar esta funcionalidade, o usuário será direcionado a uma tela informativa sobre a missa desejada. Após fornecer o dia e o local da celebração, o agendamento será salvo no aplicativo. O usuário receberá notificações quando o horário da missa se aproximar, garantindo que ele esteja sempre preparado.
+
+**Listagem de Agendamentos:** Esta funcionalidade oferece ao usuário uma visão completa de seus agendamentos futuros e passados, permitindo que ele acompanhe sua participação nas celebrações religiosas de maneira organizada.
+
+**Tema Claro/Escuro:** Para atender às preferências individuais, o aplicativo oferece a opção de alternar entre os temas claro e escuro. Isso proporciona uma experiência visual agradável, independentemente das preferências pessoais do usuário.
