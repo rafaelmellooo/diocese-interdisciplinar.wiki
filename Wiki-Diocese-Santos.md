@@ -30,6 +30,21 @@ Ambiente de desenvolvimento integrado (IDE) para criar apps Android. Foi utiliza
 Aplicativo para testar e depurar APIs REST. Ele permite enviar requisições HTTP e ver as respostas em uma interface intuitiva e fácil de usar.
 
 ***
+# Configurando o ambiente de desenvolvimento
+
+* Instalar [**Node.js**](https://nodejs.org/dist/v20.10.0/node-v20.10.0-x64.msi)
+* Instalar [**Git**](https://github.com/git-forwindows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe)
+* Baixar aplicativo **Expo Go** em seu celular (O Expo Go é uma ferramenta do Expo que permite executar o aplicativo diretamente em seu celular, sem necessitar de emuladores)
+  * Android: Expo – Apps no Google Play
+  * IOS: Expo Go on the App Store (apple.com)
+* Abrir o terminal
+  * Clone repositório usando **Git**:
+    * `git clone https://github.com/rafaelmellooo/diocese-interdisciplinar.git`
+  * Entrar na pasta gerada: `cd diocese-interdisciplinar`
+  * Executar o comando na pasta ‘diocese-interdisciplinar’: `npm start`
+* Basta usar a câmera do seu celular e apontar para o **QR Code** gerado no terminal. Caso tenha feito a instalação do Expo Go, o Expo iniciará a build e executará o aplicativo em seu celular
+
+***
 ## Funcionalidades
 
 **Versículo Diário:** Ao abrir o aplicativo, o usuário será recebido com um versículo bíblico selecionado aleatoriamente, proporcionando um momento de inspiração diária.
