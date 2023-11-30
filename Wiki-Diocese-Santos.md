@@ -30,7 +30,7 @@ Ambiente de desenvolvimento integrado (IDE) para criar apps Android. Foi utiliza
 Aplicativo para testar e depurar APIs REST. Ele permite enviar requisições HTTP e ver as respostas em uma interface intuitiva e fácil de usar.
 
 ***
-# Configurando o ambiente de desenvolvimento
+## Configurando o ambiente de desenvolvimento
 
 * Instalar [**Node.js**](https://nodejs.org/dist/v20.10.0/node-v20.10.0-x64.msi)
 * Instalar [**Git**](https://github.com/git-forwindows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe)
