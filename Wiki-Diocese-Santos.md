@@ -51,8 +51,10 @@ Aplicativo para testar e depurar APIs REST. Ele permite enviar requisições HTT
 
 **Localizar Missas:** A funcionalidade central do aplicativo permite visualizar no mapa as capelas da Baixada Santista. Além de mostrar a distância do usuário até a capela desejada, é possível filtrar por cidade e horários de missas preferidos, proporcionando uma experiência personalizada.
 
-**Agendar Missa:** Ao selecionar esta funcionalidade, o usuário será direcionado a uma tela informativa sobre a missa desejada. Após fornecer o dia e o local da celebração, o agendamento será salvo no aplicativo. O usuário receberá notificações quando o horário da missa se aproximar, garantindo que ele esteja sempre preparado.
+**Criar Lembrete para Assistir à Missa:** Ao escolher esta funcionalidade, o usuário será direcionado a uma tela informativa sobre a missa desejada. Após inserir o dia e o local da celebração, o lembrete será registrado no aplicativo. Notificações serão enviadas ao usuário conforme o horário da missa se aproximar, assegurando que ele esteja sempre preparado.
 
-**Listagem de Agendamentos:** Esta funcionalidade oferece ao usuário uma visão completa de seus agendamentos futuros e passados, permitindo que ele acompanhe sua participação nas celebrações religiosas de maneira organizada.
+**Listagem de Lembretes para Missas:** Essa funcionalidade proporciona ao usuário uma visão abrangente de todos os lembretes para assistir às missas, permitindo que ele acompanhe sua participação nas celebrações religiosas de maneira organizada.
+
+**Notícias Atuais da Igreja Católica:** Essa funcionalidade permite que o usuário esteja sempre atualizado com as últimas notícias da Igreja Católica em todo o mundo. Além disso, oferece a conveniência de compartilhar essas informações diretamente em seu aplicativo preferido, como WhatsApp ou Facebook. Dessa forma, a experiência de se manter informado torna-se não apenas acessível, mas também facilmente compartilhável com amigos e familiares.
 
 **Tema Claro/Escuro:** Para atender às preferências individuais, o aplicativo oferece a opção de alternar entre os temas claro e escuro. Isso proporciona uma experiência visual agradável, independentemente das preferências pessoais do usuário.
