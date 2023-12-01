@@ -55,6 +55,6 @@ Aplicativo para testar e depurar APIs REST. Ele permite enviar requisições HTT
 
 **Listagem de Lembretes para Missas:** Essa funcionalidade proporciona ao usuário uma visão abrangente de todos os lembretes para assistir às missas, permitindo que ele acompanhe sua participação nas celebrações religiosas de maneira organizada.
 
-**Notícias Atuais da Igreja Católica:** Essa funcionalidade permite que o usuário esteja sempre atualizado com as últimas notícias da Igreja Católica em todo o mundo. Além disso, oferece a conveniência de compartilhar essas informações diretamente em seu aplicativo preferido, como WhatsApp ou Facebook. Dessa forma, a experiência de se manter informado torna-se não apenas acessível, mas também facilmente compartilhável com amigos e familiares.
+**Exibição de Compromissos e Eventos da Diocese de Santos:** Esta funcionalidade possibilita ao usuário visualizar os compromissos e eventos da Diocese de Santos, fornecidos pela própria diocese. O usuário terá a opção de adicionar o evento à sua agenda do celular e compartilhá-lo com familiares e amigos por meio do WhatsApp, Facebook ou qualquer aplicativo de sua escolha.
 
 **Tema Claro/Escuro:** Para atender às preferências individuais, o aplicativo oferece a opção de alternar entre os temas claro e escuro. Isso proporciona uma experiência visual agradável, independentemente das preferências pessoais do usuário.
